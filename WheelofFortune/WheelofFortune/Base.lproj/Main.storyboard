@@ -1,0 +1,997 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="25098" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="CHr-Jh-QVy">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="25073"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--View Controller-->
+        <scene sceneID="tne-QT-ifu">
+            <objects>
+                <viewController id="BYZ-38-t0r" customClass="ViewController" customModule="WheelofFortune" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="8bC-Xf-vdC">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="r1g-CZ-FkN">
+                                <rect key="frame" x="16" y="73" width="52" height="40"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="52" id="fVI-ip-ltw"/>
+                                    <constraint firstAttribute="height" constant="40" id="zCd-u2-UHl"/>
+                                </constraints>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="tinted" title="⌂">
+                                    <fontDescription key="titleFontDescription" type="boldSystem" pointSize="22"/>
+                                    <directionalEdgeInsets key="contentInsets" top="0.0" leading="0.0" bottom="0.0" trailing="0.0"/>
+                                </buttonConfiguration>
+                                <connections>
+                                    <segue destination="pS1-Qg-pDF" kind="unwind" unwindAction="unwindToHome:" id="YQq-ZH-CkP"/>
+                                </connections>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="cOz-Qh-p4O">
+                                <rect key="frame" x="325" y="73" width="52" height="40"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="52" id="LYH-Mf-0xB"/>
+                                    <constraint firstAttribute="height" constant="40" id="5kG-NH-JXF"/>
+                                </constraints>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="tinted" title="↻">
+                                    <fontDescription key="titleFontDescription" type="boldSystem" pointSize="22"/>
+                                    <directionalEdgeInsets key="contentInsets" top="0.0" leading="0.0" bottom="0.0" trailing="0.0"/>
+                                </buttonConfiguration>
+                                <connections>
+                                    <action selector="restartGame:" destination="BYZ-38-t0r" eventType="touchUpInside" id="26a-32-31G"/>
+                                </connections>
+                            </button>
+                            <stackView opaque="NO" contentMode="scaleToFill" distribution="fillEqually" spacing="4" translatesAutoresizingMaskIntoConstraints="NO" id="Krk-yS-fN7">
+                                <rect key="frame" x="16" y="135" width="361" height="32"/>
+                                <subviews>
+                                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="heart" translatesAutoresizingMaskIntoConstraints="NO" id="gdu-ee-UiV">
+                                        <rect key="frame" x="0.0" y="0.0" width="32.666666666666664" height="32"/>
+                                    </imageView>
+                                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="heart" translatesAutoresizingMaskIntoConstraints="NO" id="7o0-zM-DWh">
+                                        <rect key="frame" x="36.666666666666657" y="0.0" width="32.333333333333343" height="32"/>
+                                    </imageView>
+                                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="heart" translatesAutoresizingMaskIntoConstraints="NO" id="1fi-Ub-pLl">
+                                        <rect key="frame" x="73" y="0.0" width="32.666666666666657" height="32"/>
+                                    </imageView>
+                                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="heart" translatesAutoresizingMaskIntoConstraints="NO" id="Pcu-Hg-Hku">
+                                        <rect key="frame" x="109.66666666666667" y="0.0" width="32.333333333333329" height="32"/>
+                                    </imageView>
+                                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="heart" translatesAutoresizingMaskIntoConstraints="NO" id="O9A-WM-ezW">
+                                        <rect key="frame" x="146" y="0.0" width="32.666666666666657" height="32"/>
+                                    </imageView>
+                                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="heart" translatesAutoresizingMaskIntoConstraints="NO" id="R58-JF-kqP">
+                                        <rect key="frame" x="182.66666666666666" y="0.0" width="32.333333333333343" height="32"/>
+                                    </imageView>
+                                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="heart" translatesAutoresizingMaskIntoConstraints="NO" id="u7l-Pa-9Ir">
+                                        <rect key="frame" x="219" y="0.0" width="32.666666666666657" height="32"/>
+                                    </imageView>
+                                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="heart" translatesAutoresizingMaskIntoConstraints="NO" id="8Gn-ba-Xif">
+                                        <rect key="frame" x="255.66666666666671" y="0.0" width="32.333333333333343" height="32"/>
+                                    </imageView>
+                                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="heart" translatesAutoresizingMaskIntoConstraints="NO" id="4a7-uY-yZY">
+                                        <rect key="frame" x="292" y="0.0" width="32.666666666666686" height="32"/>
+                                    </imageView>
+                                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="heart" translatesAutoresizingMaskIntoConstraints="NO" id="6JC-O6-wYV">
+                                        <rect key="frame" x="328.66666666666669" y="0.0" width="32.333333333333314" height="32"/>
+                                    </imageView>
+                                </subviews>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="32" id="O53-u9-srq">
+                                        <variation key="heightClass=compact" constant="28"/>
+                                    </constraint>
+                                    <constraint firstAttribute="width" constant="340" id="4kP-9m-wQ2"/>
+                                </constraints>
+                                <variation key="default">
+                                    <mask key="constraints">
+                                        <exclude reference="4kP-9m-wQ2"/>
+                                    </mask>
+                                </variation>
+                                <variation key="heightClass=compact">
+                                    <mask key="constraints">
+                                        <include reference="4kP-9m-wQ2"/>
+                                    </mask>
+                                </variation>
+                            </stackView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" verticalCompressionResistancePriority="1000" text="Score: 0" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="z5u-iS-F5q">
+                                <rect key="frame" x="15.999999999999996" y="185" width="63.666666666666657" height="20.333333333333343"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" verticalCompressionResistancePriority="1000" text="Reward: 0" textAlignment="right" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="0tK-Y6-8od">
+                                <rect key="frame" x="300.66666666666669" y="185" width="76.333333333333314" height="20.333333333333343"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" distribution="fillEqually" spacing="4" translatesAutoresizingMaskIntoConstraints="NO" id="0Bq-U4-0SY">
+                                <rect key="frame" x="16" y="225.33333333333337" width="361" height="220"/>
+                                <subviews>
+                                    <stackView opaque="NO" contentMode="scaleToFill" distribution="fillEqually" spacing="2" translatesAutoresizingMaskIntoConstraints="NO" id="v0x-de-Rkj">
+                                        <rect key="frame" x="0.0" y="0.0" width="361" height="40.666666666666664"/>
+                                        <subviews>
+                                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="blue block" translatesAutoresizingMaskIntoConstraints="NO" id="c1Y-um-0ay">
+                                                <rect key="frame" x="0.0" y="0.0" width="28.333333333333332" height="40.666666666666664"/>
+                                            </imageView>
+                                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="blue block" translatesAutoresizingMaskIntoConstraints="NO" id="KYi-vN-He9">
+                                                <rect key="frame" x="30.333333333333336" y="0.0" width="28.333333333333336" height="40.666666666666664"/>
+                                            </imageView>
+                                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="blue block" translatesAutoresizingMaskIntoConstraints="NO" id="8Kq-xB-Fvf">
+                                                <rect key="frame" x="60.666666666666671" y="0.0" width="28" height="40.666666666666664"/>
+                                            </imageView>
+                                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="blue block" translatesAutoresizingMaskIntoConstraints="NO" id="gze-qJ-Bbu">
+                                                <rect key="frame" x="90.666666666666671" y="0.0" width="28.333333333333329" height="40.666666666666664"/>
+                                            </imageView>
+                                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="blue block" translatesAutoresizingMaskIntoConstraints="NO" id="Gry-xZ-cPs">
+                                                <rect key="frame" x="120.99999999999999" y="0.0" width="28.333333333333329" height="40.666666666666664"/>
+                                            </imageView>
+                                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="blue block" translatesAutoresizingMaskIntoConstraints="NO" id="ujd-OU-NMq">
+                                                <rect key="frame" x="151.33333333333334" y="0.0" width="28.333333333333343" height="40.666666666666664"/>
+                                            </imageView>
+                                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="blue block" translatesAutoresizingMaskIntoConstraints="NO" id="1VL-8X-wNI">
+                                                <rect key="frame" x="181.66666666666666" y="0.0" width="28" height="40.666666666666664"/>
+                                            </imageView>
+                                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="blue block" translatesAutoresizingMaskIntoConstraints="NO" id="5Ss-bN-MpB">
+                                                <rect key="frame" x="211.66666666666666" y="0.0" width="28.333333333333343" height="40.666666666666664"/>
+                                            </imageView>
+                                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="blue block" translatesAutoresizingMaskIntoConstraints="NO" id="6lo-FF-CEJ">
+                                                <rect key="frame" x="242.00000000000003" y="0.0" width="28.333333333333343" height="40.666666666666664"/>
+                                            </imageView>
+                                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="blue block" translatesAutoresizingMaskIntoConstraints="NO" id="yP8-mc-bre">
+                                                <rect key="frame" x="272.33333333333331" y="0.0" width="28.333333333333314" height="40.666666666666664"/>
+                                            </imageView>
+                                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="blue block" translatesAutoresizingMaskIntoConstraints="NO" id="J6R-Gk-qRH">
+                                                <rect key="frame" x="302.66666666666669" y="0.0" width="28" height="40.666666666666664"/>
+                                            </imageView>
+                                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="blue block" translatesAutoresizingMaskIntoConstraints="NO" id="JVU-Xk-V0U">
+                                                <rect key="frame" x="332.66666666666669" y="0.0" width="28.333333333333314" height="40.666666666666664"/>
+                                            </imageView>
+                                        </subviews>
+                                    </stackView>
+                                    <stackView opaque="NO" contentMode="scaleToFill" distribution="fillEqually" spacing="2" translatesAutoresizingMaskIntoConstraints="NO" id="zXP-aA-MNp">
+                                        <rect key="frame" x="0.0" y="44.666666666666657" width="361" height="41"/>
+                                        <subviews>
+                                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="blue block" translatesAutoresizingMaskIntoConstraints="NO" id="baK-ND-4MA">
+                                                <rect key="frame" x="0.0" y="0.0" width="28.333333333333332" height="41"/>
+                                            </imageView>
+                                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="blue block" translatesAutoresizingMaskIntoConstraints="NO" id="L2y-md-LWM">
+                                                <rect key="frame" x="30.333333333333336" y="0.0" width="28.333333333333336" height="41"/>
+                                            </imageView>
+                                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="blue block" translatesAutoresizingMaskIntoConstraints="NO" id="Mdu-0t-TiU">
+                                                <rect key="frame" x="60.666666666666671" y="0.0" width="28" height="41"/>
+                                            </imageView>
+                                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="blue block" translatesAutoresizingMaskIntoConstraints="NO" id="T9M-5j-5aG">
+                                                <rect key="frame" x="90.666666666666671" y="0.0" width="28.333333333333329" height="41"/>
+                                            </imageView>
+                                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="blue block" translatesAutoresizingMaskIntoConstraints="NO" id="2qf-9H-Ux9">
+                                                <rect key="frame" x="120.99999999999999" y="0.0" width="28.333333333333329" height="41"/>
+                                            </imageView>
+                                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="blue block" translatesAutoresizingMaskIntoConstraints="NO" id="aGq-vA-fBT">
+                                                <rect key="frame" x="151.33333333333334" y="0.0" width="28.333333333333343" height="41"/>
+                                            </imageView>
+                                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="blue block" translatesAutoresizingMaskIntoConstraints="NO" id="sFh-le-8TE">
+                                                <rect key="frame" x="181.66666666666666" y="0.0" width="28" height="41"/>
+                                            </imageView>
+                                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="blue block" translatesAutoresizingMaskIntoConstraints="NO" id="DHu-d3-93g">
+                                                <rect key="frame" x="211.66666666666666" y="0.0" width="28.333333333333343" height="41"/>
+                                            </imageView>
+                                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="blue block" translatesAutoresizingMaskIntoConstraints="NO" id="8s4-WI-27t">
+                                                <rect key="frame" x="242.00000000000003" y="0.0" width="28.333333333333343" height="41"/>
+                                            </imageView>
+                                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="blue block" translatesAutoresizingMaskIntoConstraints="NO" id="GRs-Zp-EEu">
+                                                <rect key="frame" x="272.33333333333331" y="0.0" width="28.333333333333314" height="41"/>
+                                            </imageView>
+                                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="blue block" translatesAutoresizingMaskIntoConstraints="NO" id="Ydk-6a-nCu">
+                                                <rect key="frame" x="302.66666666666669" y="0.0" width="28" height="41"/>
+                                            </imageView>
+                                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="blue block" translatesAutoresizingMaskIntoConstraints="NO" id="Elf-qn-hEM">
+                                                <rect key="frame" x="332.66666666666669" y="0.0" width="28.333333333333314" height="41"/>
+                                            </imageView>
+                                        </subviews>
+                                    </stackView>
+                                    <stackView opaque="NO" contentMode="scaleToFill" distribution="fillEqually" spacing="2" translatesAutoresizingMaskIntoConstraints="NO" id="n4b-k0-eYs">
+                                        <rect key="frame" x="0.0" y="89.666666666666657" width="361" height="40.666666666666657"/>
+                                        <subviews>
+                                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="blue block" translatesAutoresizingMaskIntoConstraints="NO" id="179-e5-8i3">
+                                                <rect key="frame" x="0.0" y="0.0" width="28.333333333333332" height="40.666666666666664"/>
+                                            </imageView>
+                                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="blue block" translatesAutoresizingMaskIntoConstraints="NO" id="RGC-VU-33O">
+                                                <rect key="frame" x="30.333333333333336" y="0.0" width="28.333333333333336" height="40.666666666666664"/>
+                                            </imageView>
+                                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="blue block" translatesAutoresizingMaskIntoConstraints="NO" id="tic-Ty-gzv">
+                                                <rect key="frame" x="60.666666666666671" y="0.0" width="28" height="40.666666666666664"/>
+                                            </imageView>
+                                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="blue block" translatesAutoresizingMaskIntoConstraints="NO" id="EaS-0e-DdS">
+                                                <rect key="frame" x="90.666666666666671" y="0.0" width="28.333333333333329" height="40.666666666666664"/>
+                                            </imageView>
+                                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="blue block" translatesAutoresizingMaskIntoConstraints="NO" id="xiy-bs-q8y">
+                                                <rect key="frame" x="120.99999999999999" y="0.0" width="28.333333333333329" height="40.666666666666664"/>
+                                            </imageView>
+                                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="blue block" translatesAutoresizingMaskIntoConstraints="NO" id="p6e-C7-zZU">
+                                                <rect key="frame" x="151.33333333333334" y="0.0" width="28.333333333333343" height="40.666666666666664"/>
+                                            </imageView>
+                                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="blue block" translatesAutoresizingMaskIntoConstraints="NO" id="jTH-mz-yTu">
+                                                <rect key="frame" x="181.66666666666666" y="0.0" width="28" height="40.666666666666664"/>
+                                            </imageView>
+                                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="blue block" translatesAutoresizingMaskIntoConstraints="NO" id="Tuk-jf-Tmy">
+                                                <rect key="frame" x="211.66666666666666" y="0.0" width="28.333333333333343" height="40.666666666666664"/>
+                                            </imageView>
+                                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="blue block" translatesAutoresizingMaskIntoConstraints="NO" id="ROX-UV-ehA">
+                                                <rect key="frame" x="242.00000000000003" y="0.0" width="28.333333333333343" height="40.666666666666664"/>
+                                            </imageView>
+                                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="blue block" translatesAutoresizingMaskIntoConstraints="NO" id="Rl1-1y-jx3">
+                                                <rect key="frame" x="272.33333333333331" y="0.0" width="28.333333333333314" height="40.666666666666664"/>
+                                            </imageView>
+                                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="blue block" translatesAutoresizingMaskIntoConstraints="NO" id="CNT-oO-Tsr">
+                                                <rect key="frame" x="302.66666666666669" y="0.0" width="28" height="40.666666666666664"/>
+                                            </imageView>
+                                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="blue block" translatesAutoresizingMaskIntoConstraints="NO" id="6P7-ul-vLW">
+                                                <rect key="frame" x="332.66666666666669" y="0.0" width="28.333333333333314" height="40.666666666666664"/>
+                                            </imageView>
+                                        </subviews>
+                                    </stackView>
+                                    <stackView opaque="NO" contentMode="scaleToFill" distribution="fillEqually" spacing="2" translatesAutoresizingMaskIntoConstraints="NO" id="4mv-Vh-Aph">
+                                        <rect key="frame" x="0.0" y="134.33333333333334" width="361" height="41"/>
+                                        <subviews>
+                                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="blue block" translatesAutoresizingMaskIntoConstraints="NO" id="C3g-kL-wKY">
+                                                <rect key="frame" x="0.0" y="0.0" width="28.333333333333332" height="41"/>
+                                            </imageView>
+                                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="blue block" translatesAutoresizingMaskIntoConstraints="NO" id="HyL-lh-Kl6">
+                                                <rect key="frame" x="30.333333333333336" y="0.0" width="28.333333333333336" height="41"/>
+                                            </imageView>
+                                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="blue block" translatesAutoresizingMaskIntoConstraints="NO" id="SZk-TF-m5P">
+                                                <rect key="frame" x="60.666666666666671" y="0.0" width="28" height="41"/>
+                                            </imageView>
+                                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="blue block" translatesAutoresizingMaskIntoConstraints="NO" id="BwM-Aa-Cdi">
+                                                <rect key="frame" x="90.666666666666671" y="0.0" width="28.333333333333329" height="41"/>
+                                            </imageView>
+                                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="blue block" translatesAutoresizingMaskIntoConstraints="NO" id="lO9-jT-e4h">
+                                                <rect key="frame" x="120.99999999999999" y="0.0" width="28.333333333333329" height="41"/>
+                                            </imageView>
+                                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="blue block" translatesAutoresizingMaskIntoConstraints="NO" id="KYd-Le-WCm">
+                                                <rect key="frame" x="151.33333333333334" y="0.0" width="28.333333333333343" height="41"/>
+                                            </imageView>
+                                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="blue block" translatesAutoresizingMaskIntoConstraints="NO" id="6Kb-2h-RBf">
+                                                <rect key="frame" x="181.66666666666666" y="0.0" width="28" height="41"/>
+                                            </imageView>
+                                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="blue block" translatesAutoresizingMaskIntoConstraints="NO" id="b40-9E-7wl">
+                                                <rect key="frame" x="211.66666666666666" y="0.0" width="28.333333333333343" height="41"/>
+                                            </imageView>
+                                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="blue block" translatesAutoresizingMaskIntoConstraints="NO" id="Uhe-D3-I2Q">
+                                                <rect key="frame" x="242.00000000000003" y="0.0" width="28.333333333333343" height="41"/>
+                                            </imageView>
+                                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="blue block" translatesAutoresizingMaskIntoConstraints="NO" id="4H9-R1-sAb">
+                                                <rect key="frame" x="272.33333333333331" y="0.0" width="28.333333333333314" height="41"/>
+                                            </imageView>
+                                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="blue block" translatesAutoresizingMaskIntoConstraints="NO" id="YIY-BZ-iAr">
+                                                <rect key="frame" x="302.66666666666669" y="0.0" width="28" height="41"/>
+                                            </imageView>
+                                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="blue block" translatesAutoresizingMaskIntoConstraints="NO" id="Brb-ff-egl">
+                                                <rect key="frame" x="332.66666666666669" y="0.0" width="28.333333333333314" height="41"/>
+                                            </imageView>
+                                        </subviews>
+                                    </stackView>
+                                    <stackView opaque="NO" contentMode="scaleToFill" distribution="fillEqually" spacing="2" translatesAutoresizingMaskIntoConstraints="NO" id="r5w-00-row">
+                                        <rect key="frame" x="0.0" y="179.33333333333334" width="361" height="40.666666666666657"/>
+                                        <subviews>
+                                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="blue block" translatesAutoresizingMaskIntoConstraints="NO" id="r5t-01-a01">
+                                                <rect key="frame" x="0.0" y="0.0" width="28.333333333333332" height="40.666666666666664"/>
+                                            </imageView>
+                                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="blue block" translatesAutoresizingMaskIntoConstraints="NO" id="r5t-02-a02">
+                                                <rect key="frame" x="30.333333333333336" y="0.0" width="28.333333333333336" height="40.666666666666664"/>
+                                            </imageView>
+                                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="blue block" translatesAutoresizingMaskIntoConstraints="NO" id="r5t-03-a03">
+                                                <rect key="frame" x="60.666666666666671" y="0.0" width="28" height="40.666666666666664"/>
+                                            </imageView>
+                                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="blue block" translatesAutoresizingMaskIntoConstraints="NO" id="r5t-04-a04">
+                                                <rect key="frame" x="90.666666666666671" y="0.0" width="28.333333333333329" height="40.666666666666664"/>
+                                            </imageView>
+                                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="blue block" translatesAutoresizingMaskIntoConstraints="NO" id="r5t-05-a05">
+                                                <rect key="frame" x="120.99999999999999" y="0.0" width="28.333333333333329" height="40.666666666666664"/>
+                                            </imageView>
+                                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="blue block" translatesAutoresizingMaskIntoConstraints="NO" id="r5t-06-a06">
+                                                <rect key="frame" x="151.33333333333334" y="0.0" width="28.333333333333343" height="40.666666666666664"/>
+                                            </imageView>
+                                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="blue block" translatesAutoresizingMaskIntoConstraints="NO" id="r5t-07-a07">
+                                                <rect key="frame" x="181.66666666666666" y="0.0" width="28" height="40.666666666666664"/>
+                                            </imageView>
+                                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="blue block" translatesAutoresizingMaskIntoConstraints="NO" id="r5t-08-a08">
+                                                <rect key="frame" x="211.66666666666666" y="0.0" width="28.333333333333343" height="40.666666666666664"/>
+                                            </imageView>
+                                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="blue block" translatesAutoresizingMaskIntoConstraints="NO" id="r5t-09-a09">
+                                                <rect key="frame" x="242.00000000000003" y="0.0" width="28.333333333333343" height="40.666666666666664"/>
+                                            </imageView>
+                                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="blue block" translatesAutoresizingMaskIntoConstraints="NO" id="r5t-10-a10">
+                                                <rect key="frame" x="272.33333333333331" y="0.0" width="28.333333333333314" height="40.666666666666664"/>
+                                            </imageView>
+                                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="blue block" translatesAutoresizingMaskIntoConstraints="NO" id="r5t-11-a11">
+                                                <rect key="frame" x="302.66666666666669" y="0.0" width="28" height="40.666666666666664"/>
+                                            </imageView>
+                                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="blue block" translatesAutoresizingMaskIntoConstraints="NO" id="r5t-12-a12">
+                                                <rect key="frame" x="332.66666666666669" y="0.0" width="28.333333333333314" height="40.666666666666664"/>
+                                            </imageView>
+                                        </subviews>
+                                    </stackView>
+                                </subviews>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="220" id="brd-ht-001"/>
+                                </constraints>
+                                <variation key="heightClass=compact">
+                                    <mask key="constraints">
+                                        <exclude reference="brd-ht-001"/>
+                                    </mask>
+                                </variation>
+                            </stackView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" verticalCompressionResistancePriority="1000" text="Category" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="tqd-ub-nZ1">
+                                <rect key="frame" x="16" y="463.33333333333331" width="361" height="20.333333333333314"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="Solve puzzle..." textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="DS1-bB-btK">
+                                <rect key="frame" x="16" y="499.66666666666674" width="274" height="36"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="36" id="5gZ-sN-Pbz"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                <textInputTraits key="textInputTraits"/>
+                            </textField>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="cVd-hc-Hy5">
+                                <rect key="frame" x="302" y="499.66666666666674" width="75" height="36"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="36" id="btn-ht-001"/>
+                                    <constraint firstAttribute="width" constant="75" id="btn-wd-001"/>
+                                </constraints>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="gray" title="Solve">
+                                    <fontDescription key="titleFontDescription" type="boldSystem" pointSize="17"/>
+                                </buttonConfiguration>
+                                <connections>
+                                    <action selector="solveButtonTapped:" destination="BYZ-38-t0r" eventType="touchUpInside" id="xDp-HV-Izm"/>
+                                </connections>
+                            </button>
+                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" distribution="fillEqually" spacing="8" translatesAutoresizingMaskIntoConstraints="NO" id="xBY-r7-Zco">
+                                <rect key="frame" x="16" y="559.66666666666663" width="361" height="234.33333333333337"/>
+                                <subviews>
+                                    <stackView opaque="NO" contentMode="scaleToFill" distribution="fillEqually" spacing="2" translatesAutoresizingMaskIntoConstraints="NO" id="jLQ-0L-lbA">
+                                        <rect key="frame" x="0.0" y="0.0" width="361" height="72.666666666666671"/>
+                                        <subviews>
+                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Goj-Hj-x7S">
+                                                <rect key="frame" x="0.0" y="0.0" width="38.333333333333336" height="72.666666666666671"/>
+                                                <state key="normal" title="Button"/>
+                                                <buttonConfiguration key="configuration" style="plain" title="A">
+                                                    <fontDescription key="titleFontDescription" type="boldSystem" pointSize="20"/>
+                                                    <directionalEdgeInsets key="contentInsets" top="0.0" leading="0.0" bottom="0.0" trailing="0.0"/>
+                                                </buttonConfiguration>
+                                                <connections>
+                                                    <action selector="letterTap:" destination="BYZ-38-t0r" eventType="touchUpInside" id="OYC-hu-y5g"/>
+                                                </connections>
+                                            </button>
+                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="JuR-l0-iSz">
+                                                <rect key="frame" x="40.333333333333329" y="0.0" width="38.333333333333329" height="72.666666666666671"/>
+                                                <state key="normal" title="Button"/>
+                                                <buttonConfiguration key="configuration" style="plain" title="B">
+                                                    <fontDescription key="titleFontDescription" type="boldSystem" pointSize="20"/>
+                                                    <directionalEdgeInsets key="contentInsets" top="0.0" leading="0.0" bottom="0.0" trailing="0.0"/>
+                                                </buttonConfiguration>
+                                                <connections>
+                                                    <action selector="letterTap:" destination="BYZ-38-t0r" eventType="touchUpInside" id="cjs-a7-wUW"/>
+                                                </connections>
+                                            </button>
+                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Guh-tG-B5A">
+                                                <rect key="frame" x="80.666666666666671" y="0.0" width="38.333333333333329" height="72.666666666666671"/>
+                                                <state key="normal" title="Button"/>
+                                                <buttonConfiguration key="configuration" style="plain" title="C">
+                                                    <fontDescription key="titleFontDescription" type="boldSystem" pointSize="20"/>
+                                                    <directionalEdgeInsets key="contentInsets" top="0.0" leading="0.0" bottom="0.0" trailing="0.0"/>
+                                                </buttonConfiguration>
+                                                <connections>
+                                                    <action selector="letterTap:" destination="BYZ-38-t0r" eventType="touchUpInside" id="xFz-sG-Yrv"/>
+                                                </connections>
+                                            </button>
+                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="FEg-3g-Zae">
+                                                <rect key="frame" x="120.99999999999999" y="0.0" width="38.333333333333329" height="72.666666666666671"/>
+                                                <state key="normal" title="Button"/>
+                                                <buttonConfiguration key="configuration" style="plain" title="D">
+                                                    <fontDescription key="titleFontDescription" type="boldSystem" pointSize="20"/>
+                                                    <directionalEdgeInsets key="contentInsets" top="0.0" leading="0.0" bottom="0.0" trailing="0.0"/>
+                                                </buttonConfiguration>
+                                                <connections>
+                                                    <action selector="letterTap:" destination="BYZ-38-t0r" eventType="touchUpInside" id="jtb-m4-7wc"/>
+                                                </connections>
+                                            </button>
+                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="2kJ-q2-6oO">
+                                                <rect key="frame" x="161.33333333333334" y="0.0" width="38.333333333333343" height="72.666666666666671"/>
+                                                <state key="normal" title="Button"/>
+                                                <buttonConfiguration key="configuration" style="plain" title="E">
+                                                    <fontDescription key="titleFontDescription" type="boldSystem" pointSize="20"/>
+                                                    <directionalEdgeInsets key="contentInsets" top="0.0" leading="0.0" bottom="0.0" trailing="0.0"/>
+                                                </buttonConfiguration>
+                                                <connections>
+                                                    <action selector="letterTap:" destination="BYZ-38-t0r" eventType="touchUpInside" id="iC3-Q2-aN8"/>
+                                                </connections>
+                                            </button>
+                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="fHv-tg-Fdu">
+                                                <rect key="frame" x="201.66666666666666" y="0.0" width="38.333333333333343" height="72.666666666666671"/>
+                                                <state key="normal" title="Button"/>
+                                                <buttonConfiguration key="configuration" style="plain" title="F">
+                                                    <fontDescription key="titleFontDescription" type="boldSystem" pointSize="20"/>
+                                                    <directionalEdgeInsets key="contentInsets" top="0.0" leading="0.0" bottom="0.0" trailing="0.0"/>
+                                                </buttonConfiguration>
+                                                <connections>
+                                                    <action selector="letterTap:" destination="BYZ-38-t0r" eventType="touchUpInside" id="QvX-xs-TuR"/>
+                                                </connections>
+                                            </button>
+                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="TWo-F4-uBW">
+                                                <rect key="frame" x="242.00000000000003" y="0.0" width="38.333333333333343" height="72.666666666666671"/>
+                                                <state key="normal" title="Button"/>
+                                                <buttonConfiguration key="configuration" style="plain" title="G">
+                                                    <fontDescription key="titleFontDescription" type="boldSystem" pointSize="20"/>
+                                                    <directionalEdgeInsets key="contentInsets" top="0.0" leading="0.0" bottom="0.0" trailing="0.0"/>
+                                                </buttonConfiguration>
+                                                <connections>
+                                                    <action selector="letterTap:" destination="BYZ-38-t0r" eventType="touchUpInside" id="Ny6-wn-syj"/>
+                                                </connections>
+                                            </button>
+                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="zL8-XL-3kX">
+                                                <rect key="frame" x="282.33333333333331" y="0.0" width="38.333333333333314" height="72.666666666666671"/>
+                                                <state key="normal" title="Button"/>
+                                                <buttonConfiguration key="configuration" style="plain" title="H">
+                                                    <fontDescription key="titleFontDescription" type="boldSystem" pointSize="20"/>
+                                                    <directionalEdgeInsets key="contentInsets" top="0.0" leading="0.0" bottom="0.0" trailing="0.0"/>
+                                                </buttonConfiguration>
+                                                <connections>
+                                                    <action selector="letterTap:" destination="BYZ-38-t0r" eventType="touchUpInside" id="9dD-Pc-QrM"/>
+                                                </connections>
+                                            </button>
+                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="54d-MO-9bZ">
+                                                <rect key="frame" x="322.66666666666669" y="0.0" width="38.333333333333314" height="72.666666666666671"/>
+                                                <state key="normal" title="Button"/>
+                                                <buttonConfiguration key="configuration" style="plain" title="I">
+                                                    <fontDescription key="titleFontDescription" type="boldSystem" pointSize="20"/>
+                                                    <directionalEdgeInsets key="contentInsets" top="0.0" leading="0.0" bottom="0.0" trailing="0.0"/>
+                                                </buttonConfiguration>
+                                                <connections>
+                                                    <action selector="letterTap:" destination="BYZ-38-t0r" eventType="touchUpInside" id="iES-5c-fWf"/>
+                                                </connections>
+                                            </button>
+                                        </subviews>
+                                    </stackView>
+                                    <stackView opaque="NO" contentMode="scaleToFill" distribution="fillEqually" spacing="2" translatesAutoresizingMaskIntoConstraints="NO" id="GD3-yN-D78">
+                                        <rect key="frame" x="0.0" y="80.666666666666742" width="361" height="73"/>
+                                        <subviews>
+                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="g7M-fU-DqL">
+                                                <rect key="frame" x="0.0" y="0.0" width="38.333333333333336" height="73"/>
+                                                <state key="normal" title="Button"/>
+                                                <buttonConfiguration key="configuration" style="plain" title="J">
+                                                    <fontDescription key="titleFontDescription" type="boldSystem" pointSize="20"/>
+                                                    <directionalEdgeInsets key="contentInsets" top="0.0" leading="0.0" bottom="0.0" trailing="0.0"/>
+                                                </buttonConfiguration>
+                                                <connections>
+                                                    <action selector="letterTap:" destination="BYZ-38-t0r" eventType="touchUpInside" id="rFK-t8-cbL"/>
+                                                </connections>
+                                            </button>
+                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="N9C-Ot-bWx">
+                                                <rect key="frame" x="40.333333333333329" y="0.0" width="38.333333333333329" height="73"/>
+                                                <state key="normal" title="Button"/>
+                                                <buttonConfiguration key="configuration" style="plain" title="K">
+                                                    <fontDescription key="titleFontDescription" type="boldSystem" pointSize="20"/>
+                                                    <directionalEdgeInsets key="contentInsets" top="0.0" leading="0.0" bottom="0.0" trailing="0.0"/>
+                                                </buttonConfiguration>
+                                                <connections>
+                                                    <action selector="letterTap:" destination="BYZ-38-t0r" eventType="touchUpInside" id="o4N-cW-GqQ"/>
+                                                </connections>
+                                            </button>
+                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="FgE-Z1-qUm">
+                                                <rect key="frame" x="80.666666666666671" y="0.0" width="38.333333333333329" height="73"/>
+                                                <state key="normal" title="Button"/>
+                                                <buttonConfiguration key="configuration" style="plain" title="L">
+                                                    <fontDescription key="titleFontDescription" type="boldSystem" pointSize="20"/>
+                                                    <directionalEdgeInsets key="contentInsets" top="0.0" leading="0.0" bottom="0.0" trailing="0.0"/>
+                                                </buttonConfiguration>
+                                                <connections>
+                                                    <action selector="letterTap:" destination="BYZ-38-t0r" eventType="touchUpInside" id="hwV-da-3fa"/>
+                                                </connections>
+                                            </button>
+                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="h27-4f-Sdm">
+                                                <rect key="frame" x="120.99999999999999" y="0.0" width="38.333333333333329" height="73"/>
+                                                <state key="normal" title="Button"/>
+                                                <buttonConfiguration key="configuration" style="plain" title="M">
+                                                    <fontDescription key="titleFontDescription" type="boldSystem" pointSize="20"/>
+                                                    <directionalEdgeInsets key="contentInsets" top="0.0" leading="0.0" bottom="0.0" trailing="0.0"/>
+                                                </buttonConfiguration>
+                                                <connections>
+                                                    <action selector="letterTap:" destination="BYZ-38-t0r" eventType="touchUpInside" id="cF7-84-0X3"/>
+                                                </connections>
+                                            </button>
+                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="M2E-wX-aNw">
+                                                <rect key="frame" x="161.33333333333334" y="0.0" width="38.333333333333343" height="73"/>
+                                                <state key="normal" title="Button"/>
+                                                <buttonConfiguration key="configuration" style="plain" title="N">
+                                                    <fontDescription key="titleFontDescription" type="boldSystem" pointSize="20"/>
+                                                    <directionalEdgeInsets key="contentInsets" top="0.0" leading="0.0" bottom="0.0" trailing="0.0"/>
+                                                </buttonConfiguration>
+                                                <connections>
+                                                    <action selector="letterTap:" destination="BYZ-38-t0r" eventType="touchUpInside" id="TS8-M5-SZT"/>
+                                                </connections>
+                                            </button>
+                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="0jQ-is-EHq">
+                                                <rect key="frame" x="201.66666666666666" y="0.0" width="38.333333333333343" height="73"/>
+                                                <state key="normal" title="Button"/>
+                                                <buttonConfiguration key="configuration" style="plain" title="O">
+                                                    <fontDescription key="titleFontDescription" type="boldSystem" pointSize="20"/>
+                                                    <directionalEdgeInsets key="contentInsets" top="0.0" leading="0.0" bottom="0.0" trailing="0.0"/>
+                                                </buttonConfiguration>
+                                                <connections>
+                                                    <action selector="letterTap:" destination="BYZ-38-t0r" eventType="touchUpInside" id="xtB-f1-8PH"/>
+                                                </connections>
+                                            </button>
+                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="IDV-W6-dMM">
+                                                <rect key="frame" x="242.00000000000003" y="0.0" width="38.333333333333343" height="73"/>
+                                                <state key="normal" title="Button"/>
+                                                <buttonConfiguration key="configuration" style="plain" title="P">
+                                                    <fontDescription key="titleFontDescription" type="boldSystem" pointSize="20"/>
+                                                    <directionalEdgeInsets key="contentInsets" top="0.0" leading="0.0" bottom="0.0" trailing="0.0"/>
+                                                </buttonConfiguration>
+                                                <connections>
+                                                    <action selector="letterTap:" destination="BYZ-38-t0r" eventType="touchUpInside" id="Nvc-ZF-8t8"/>
+                                                </connections>
+                                            </button>
+                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="OTF-3p-L0M">
+                                                <rect key="frame" x="282.33333333333331" y="0.0" width="38.333333333333314" height="73"/>
+                                                <state key="normal" title="Button"/>
+                                                <buttonConfiguration key="configuration" style="plain" title="Q">
+                                                    <fontDescription key="titleFontDescription" type="boldSystem" pointSize="20"/>
+                                                    <directionalEdgeInsets key="contentInsets" top="0.0" leading="0.0" bottom="0.0" trailing="0.0"/>
+                                                </buttonConfiguration>
+                                                <connections>
+                                                    <action selector="letterTap:" destination="BYZ-38-t0r" eventType="touchUpInside" id="yMN-w5-q6O"/>
+                                                </connections>
+                                            </button>
+                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="K3K-62-0mi">
+                                                <rect key="frame" x="322.66666666666669" y="0.0" width="38.333333333333314" height="73"/>
+                                                <state key="normal" title="Button"/>
+                                                <buttonConfiguration key="configuration" style="plain" title="R">
+                                                    <fontDescription key="titleFontDescription" type="boldSystem" pointSize="20"/>
+                                                    <directionalEdgeInsets key="contentInsets" top="0.0" leading="0.0" bottom="0.0" trailing="0.0"/>
+                                                </buttonConfiguration>
+                                                <connections>
+                                                    <action selector="letterTap:" destination="BYZ-38-t0r" eventType="touchUpInside" id="vXn-vc-bxh"/>
+                                                </connections>
+                                            </button>
+                                        </subviews>
+                                    </stackView>
+                                    <stackView opaque="NO" contentMode="scaleToFill" distribution="fillEqually" spacing="2" translatesAutoresizingMaskIntoConstraints="NO" id="lrL-Se-vC4">
+                                        <rect key="frame" x="0.0" y="161.66666666666674" width="361" height="72.666666666666686"/>
+                                        <subviews>
+                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="SU2-l6-DDR">
+                                                <rect key="frame" x="0.0" y="0.0" width="38.333333333333336" height="72.666666666666671"/>
+                                                <state key="normal" title="Button"/>
+                                                <buttonConfiguration key="configuration" style="plain" title="S">
+                                                    <fontDescription key="titleFontDescription" type="boldSystem" pointSize="20"/>
+                                                    <directionalEdgeInsets key="contentInsets" top="0.0" leading="0.0" bottom="0.0" trailing="0.0"/>
+                                                </buttonConfiguration>
+                                                <connections>
+                                                    <action selector="letterTap:" destination="BYZ-38-t0r" eventType="touchUpInside" id="fxb-gU-iL0"/>
+                                                </connections>
+                                            </button>
+                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="f5f-Wo-XP6">
+                                                <rect key="frame" x="40.333333333333329" y="0.0" width="38.333333333333329" height="72.666666666666671"/>
+                                                <state key="normal" title="Button"/>
+                                                <buttonConfiguration key="configuration" style="plain" title="T">
+                                                    <fontDescription key="titleFontDescription" type="boldSystem" pointSize="20"/>
+                                                    <directionalEdgeInsets key="contentInsets" top="0.0" leading="0.0" bottom="0.0" trailing="0.0"/>
+                                                </buttonConfiguration>
+                                                <connections>
+                                                    <action selector="letterTap:" destination="BYZ-38-t0r" eventType="touchUpInside" id="Mbs-Eb-fTZ"/>
+                                                </connections>
+                                            </button>
+                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="GPe-8D-32s">
+                                                <rect key="frame" x="80.666666666666671" y="0.0" width="38.333333333333329" height="72.666666666666671"/>
+                                                <state key="normal" title="Button"/>
+                                                <buttonConfiguration key="configuration" style="plain" title="U">
+                                                    <fontDescription key="titleFontDescription" type="boldSystem" pointSize="20"/>
+                                                    <directionalEdgeInsets key="contentInsets" top="0.0" leading="0.0" bottom="0.0" trailing="0.0"/>
+                                                </buttonConfiguration>
+                                                <connections>
+                                                    <action selector="letterTap:" destination="BYZ-38-t0r" eventType="touchUpInside" id="2eF-Z2-G7a"/>
+                                                </connections>
+                                            </button>
+                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="fcP-bI-6BM">
+                                                <rect key="frame" x="120.99999999999999" y="0.0" width="38.333333333333329" height="72.666666666666671"/>
+                                                <state key="normal" title="Button"/>
+                                                <buttonConfiguration key="configuration" style="plain" title="V">
+                                                    <fontDescription key="titleFontDescription" type="boldSystem" pointSize="20"/>
+                                                    <directionalEdgeInsets key="contentInsets" top="0.0" leading="0.0" bottom="0.0" trailing="0.0"/>
+                                                </buttonConfiguration>
+                                                <connections>
+                                                    <action selector="letterTap:" destination="BYZ-38-t0r" eventType="touchUpInside" id="VZh-eV-a2R"/>
+                                                </connections>
+                                            </button>
+                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="zaA-hS-sEP">
+                                                <rect key="frame" x="161.33333333333334" y="0.0" width="38.333333333333343" height="72.666666666666671"/>
+                                                <state key="normal" title="Button"/>
+                                                <buttonConfiguration key="configuration" style="plain" title="W">
+                                                    <fontDescription key="titleFontDescription" type="boldSystem" pointSize="20"/>
+                                                    <directionalEdgeInsets key="contentInsets" top="0.0" leading="0.0" bottom="0.0" trailing="0.0"/>
+                                                </buttonConfiguration>
+                                                <connections>
+                                                    <action selector="letterTap:" destination="BYZ-38-t0r" eventType="touchUpInside" id="HiZ-RH-W4S"/>
+                                                </connections>
+                                            </button>
+                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="uSN-Xm-ooh">
+                                                <rect key="frame" x="201.66666666666666" y="0.0" width="38.333333333333343" height="72.666666666666671"/>
+                                                <state key="normal" title="Button"/>
+                                                <buttonConfiguration key="configuration" style="plain" title="X">
+                                                    <fontDescription key="titleFontDescription" type="boldSystem" pointSize="20"/>
+                                                    <directionalEdgeInsets key="contentInsets" top="0.0" leading="0.0" bottom="0.0" trailing="0.0"/>
+                                                </buttonConfiguration>
+                                                <connections>
+                                                    <action selector="letterTap:" destination="BYZ-38-t0r" eventType="touchUpInside" id="hN2-b2-M5X"/>
+                                                </connections>
+                                            </button>
+                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="LkF-Sm-gh3">
+                                                <rect key="frame" x="242.00000000000003" y="0.0" width="38.333333333333343" height="72.666666666666671"/>
+                                                <state key="normal" title="Button"/>
+                                                <buttonConfiguration key="configuration" style="plain" title="Y">
+                                                    <fontDescription key="titleFontDescription" type="boldSystem" pointSize="20"/>
+                                                    <directionalEdgeInsets key="contentInsets" top="0.0" leading="0.0" bottom="0.0" trailing="0.0"/>
+                                                </buttonConfiguration>
+                                                <connections>
+                                                    <action selector="letterTap:" destination="BYZ-38-t0r" eventType="touchUpInside" id="IL9-bF-Uhq"/>
+                                                </connections>
+                                            </button>
+                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="46T-mE-iuZ">
+                                                <rect key="frame" x="282.33333333333331" y="0.0" width="38.333333333333314" height="72.666666666666671"/>
+                                                <state key="normal" title="Button"/>
+                                                <buttonConfiguration key="configuration" style="plain" title="Z">
+                                                    <fontDescription key="titleFontDescription" type="boldSystem" pointSize="20"/>
+                                                    <directionalEdgeInsets key="contentInsets" top="0.0" leading="0.0" bottom="0.0" trailing="0.0"/>
+                                                </buttonConfiguration>
+                                                <connections>
+                                                    <action selector="letterTap:" destination="BYZ-38-t0r" eventType="touchUpInside" id="Q2P-wj-UCM"/>
+                                                </connections>
+                                            </button>
+                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Nqc-6t-Z35">
+                                                <rect key="frame" x="322.66666666666669" y="0.0" width="38.333333333333314" height="72.666666666666671"/>
+                                                <state key="normal" title="Button"/>
+                                                <buttonConfiguration key="configuration" style="plain" title="">
+                                                    <directionalEdgeInsets key="contentInsets" top="0.0" leading="0.0" bottom="0.0" trailing="0.0"/>
+                                                </buttonConfiguration>
+                                            </button>
+                                        </subviews>
+                                    </stackView>
+                                </subviews>
+                            </stackView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="Krk-yS-fN7" firstAttribute="top" secondItem="r1g-CZ-FkN" secondAttribute="bottom" constant="22" id="pf0-fg-8bU"/>
+                            <constraint firstItem="Krk-yS-fN7" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="16" id="ARm-Z4-ias"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="Krk-yS-fN7" secondAttribute="trailing" constant="16" id="wdI-1n-yXy"/>
+                            <constraint firstItem="z5u-iS-F5q" firstAttribute="top" secondItem="Krk-yS-fN7" secondAttribute="bottom" constant="18" id="a4W-pA-YKn"/>
+                            <constraint firstItem="z5u-iS-F5q" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="16" id="aGM-ZV-12v">
+                                <variation key="heightClass=compact" constant="12"/>
+                            </constraint>
+                            <constraint firstItem="0tK-Y6-8od" firstAttribute="top" secondItem="Krk-yS-fN7" secondAttribute="bottom" constant="18" id="yWS-OO-beC"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="0tK-Y6-8od" secondAttribute="trailing" constant="16" id="rnB-Cq-dBs"/>
+                            <constraint firstItem="0Bq-U4-0SY" firstAttribute="top" secondItem="z5u-iS-F5q" secondAttribute="bottom" constant="20" id="Ptv-O6-1kP">
+                                <variation key="heightClass=compact" constant="8"/>
+                            </constraint>
+                            <constraint firstItem="0Bq-U4-0SY" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="16" id="kr2-UY-Ufz">
+                                <variation key="heightClass=compact" constant="12"/>
+                            </constraint>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="0Bq-U4-0SY" secondAttribute="trailing" constant="16" id="Tg2-qN-wda"/>
+                            <constraint firstItem="tqd-ub-nZ1" firstAttribute="top" secondItem="0Bq-U4-0SY" secondAttribute="bottom" constant="18" id="08X-El-YxC">
+                                <variation key="heightClass=compact" constant="8"/>
+                            </constraint>
+                            <constraint firstItem="tqd-ub-nZ1" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="16" id="R3K-HT-CPj">
+                                <variation key="heightClass=compact" constant="12"/>
+                            </constraint>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="tqd-ub-nZ1" secondAttribute="trailing" constant="16" id="DmG-MM-zM0"/>
+                            <constraint firstItem="DS1-bB-btK" firstAttribute="top" secondItem="tqd-ub-nZ1" secondAttribute="bottom" constant="16" id="UZe-1s-dhD"/>
+                            <constraint firstItem="DS1-bB-btK" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="16" id="Y8d-Zj-d2d"/>
+                            <constraint firstItem="cVd-hc-Hy5" firstAttribute="top" secondItem="tqd-ub-nZ1" secondAttribute="bottom" constant="16" id="Tay-Ds-5WG"/>
+                            <constraint firstItem="cVd-hc-Hy5" firstAttribute="leading" secondItem="DS1-bB-btK" secondAttribute="trailing" constant="12" id="ij9-oy-0iQ">
+                                <variation key="heightClass=compact" constant="8"/>
+                            </constraint>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="cVd-hc-Hy5" secondAttribute="trailing" constant="16" id="RgX-VG-zmW">
+                                <variation key="heightClass=compact" constant="12"/>
+                            </constraint>
+                            <constraint firstItem="xBY-r7-Zco" firstAttribute="top" secondItem="DS1-bB-btK" secondAttribute="bottom" constant="24" id="Anp-zA-Rpo">
+                                <variation key="heightClass=compact" constant="10"/>
+                            </constraint>
+                            <constraint firstItem="xBY-r7-Zco" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="16" id="jLW-ot-azH"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="xBY-r7-Zco" secondAttribute="trailing" constant="16" id="Y2S-UL-k7r">
+                                <variation key="heightClass=compact" constant="12"/>
+                            </constraint>
+                            <constraint firstItem="r1g-CZ-FkN" firstAttribute="top" secondItem="6Tk-OE-BBY" secondAttribute="top" constant="14" id="WcZ-Pc-2aq">
+                                <variation key="heightClass=compact" constant="8"/>
+                            </constraint>
+                            <constraint firstItem="r1g-CZ-FkN" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="16" id="Rh6-E9-sig">
+                                <variation key="heightClass=compact" constant="12"/>
+                            </constraint>
+                            <constraint firstItem="cOz-Qh-p4O" firstAttribute="top" secondItem="6Tk-OE-BBY" secondAttribute="top" constant="14" id="eZa-Qp-DMz">
+                                <variation key="heightClass=compact" constant="8"/>
+                            </constraint>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="cOz-Qh-p4O" secondAttribute="trailing" constant="16" id="P6b-Ao-cXN">
+                                <variation key="heightClass=compact" constant="12"/>
+                            </constraint>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="bottom" secondItem="xBY-r7-Zco" secondAttribute="bottom" constant="24" id="jwF-IB-DK9">
+                                <variation key="heightClass=compact" constant="10"/>
+                            </constraint>
+                            <constraint firstItem="Krk-yS-fN7" firstAttribute="centerX" secondItem="6Tk-OE-BBY" secondAttribute="centerX" id="8tR-3n-vB7"/>
+                            <constraint firstItem="Krk-yS-fN7" firstAttribute="centerY" secondItem="r1g-CZ-FkN" secondAttribute="centerY" id="m2V-7x-pL9"/>
+                            <constraint firstItem="z5u-iS-F5q" firstAttribute="top" secondItem="r1g-CZ-FkN" secondAttribute="bottom" constant="8" id="q6N-4z-kW3"/>
+                            <constraint firstItem="0tK-Y6-8od" firstAttribute="top" secondItem="r1g-CZ-FkN" secondAttribute="bottom" constant="8" id="p9D-2c-yH5"/>
+                            <constraint firstItem="0tK-Y6-8od" firstAttribute="trailing" secondItem="0Bq-U4-0SY" secondAttribute="trailing" id="w3F-8j-nT4"/>
+                            <constraint firstItem="tqd-ub-nZ1" firstAttribute="trailing" secondItem="0Bq-U4-0SY" secondAttribute="trailing" id="b7G-5v-rM8"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="bottom" secondItem="tqd-ub-nZ1" secondAttribute="bottom" constant="10" id="d4H-9q-sK6"/>
+                            <constraint firstItem="DS1-bB-btK" firstAttribute="top" secondItem="r1g-CZ-FkN" secondAttribute="bottom" constant="8" id="f8J-6w-xP2"/>
+                            <constraint firstItem="cVd-hc-Hy5" firstAttribute="top" secondItem="r1g-CZ-FkN" secondAttribute="bottom" constant="8" id="g2K-4y-zN9"/>
+                            <constraint firstItem="DS1-bB-btK" firstAttribute="leading" secondItem="0Bq-U4-0SY" secondAttribute="trailing" constant="16" id="h5L-7b-cR3"/>
+                            <constraint firstItem="xBY-r7-Zco" firstAttribute="leading" secondItem="0Bq-U4-0SY" secondAttribute="trailing" constant="16" id="j9M-3d-vT7"/>
+                            <constraint firstItem="0Bq-U4-0SY" firstAttribute="width" secondItem="xBY-r7-Zco" secondAttribute="width" id="k3N-8f-wX4"/>
+                        </constraints>
+                        <variation key="default">
+                            <mask key="constraints">
+                                <exclude reference="8tR-3n-vB7"/>
+                                <exclude reference="m2V-7x-pL9"/>
+                                <exclude reference="q6N-4z-kW3"/>
+                                <exclude reference="p9D-2c-yH5"/>
+                                <exclude reference="w3F-8j-nT4"/>
+                                <exclude reference="b7G-5v-rM8"/>
+                                <exclude reference="d4H-9q-sK6"/>
+                                <exclude reference="f8J-6w-xP2"/>
+                                <exclude reference="g2K-4y-zN9"/>
+                                <exclude reference="h5L-7b-cR3"/>
+                                <exclude reference="j9M-3d-vT7"/>
+                                <exclude reference="k3N-8f-wX4"/>
+                            </mask>
+                        </variation>
+                        <variation key="heightClass=compact">
+                            <mask key="constraints">
+                                <exclude reference="pf0-fg-8bU"/>
+                                <exclude reference="ARm-Z4-ias"/>
+                                <exclude reference="wdI-1n-yXy"/>
+                                <exclude reference="a4W-pA-YKn"/>
+                                <exclude reference="yWS-OO-beC"/>
+                                <exclude reference="rnB-Cq-dBs"/>
+                                <exclude reference="Tg2-qN-wda"/>
+                                <exclude reference="DmG-MM-zM0"/>
+                                <exclude reference="UZe-1s-dhD"/>
+                                <exclude reference="Y8d-Zj-d2d"/>
+                                <exclude reference="Tay-Ds-5WG"/>
+                                <exclude reference="jLW-ot-azH"/>
+                                <include reference="8tR-3n-vB7"/>
+                                <include reference="m2V-7x-pL9"/>
+                                <include reference="q6N-4z-kW3"/>
+                                <include reference="p9D-2c-yH5"/>
+                                <include reference="w3F-8j-nT4"/>
+                                <include reference="b7G-5v-rM8"/>
+                                <include reference="d4H-9q-sK6"/>
+                                <include reference="f8J-6w-xP2"/>
+                                <include reference="g2K-4y-zN9"/>
+                                <include reference="h5L-7b-cR3"/>
+                                <include reference="j9M-3d-vT7"/>
+                                <include reference="k3N-8f-wX4"/>
+                            </mask>
+                        </variation>
+                    </view>
+                    <navigationItem key="navigationItem" id="KlC-Ch-973"/>
+                    <connections>
+                        <outlet property="categoryLabel" destination="tqd-ub-nZ1" id="Ph2-pU-nij"/>
+                        <outlet property="rewardLabel" destination="0tK-Y6-8od" id="fmt-b0-GtJ"/>
+                        <outlet property="scoreLabel" destination="z5u-iS-F5q" id="Jl5-Ow-MPm"/>
+                        <outlet property="solveButton" destination="cVd-hc-Hy5" id="1X8-Mu-xiw"/>
+                        <outlet property="solveTextField" destination="DS1-bB-btK" id="5zd-xd-K25"/>
+                        <outletCollection property="boardTiles" destination="c1Y-um-0ay" collectionClass="NSMutableArray" id="n8M-Fn-9g6"/>
+                        <outletCollection property="boardTiles" destination="KYi-vN-He9" collectionClass="NSMutableArray" id="4xS-pG-uKS"/>
+                        <outletCollection property="boardTiles" destination="8Kq-xB-Fvf" collectionClass="NSMutableArray" id="5WI-kf-45c"/>
+                        <outletCollection property="boardTiles" destination="gze-qJ-Bbu" collectionClass="NSMutableArray" id="FdH-OW-gQZ"/>
+                        <outletCollection property="boardTiles" destination="Gry-xZ-cPs" collectionClass="NSMutableArray" id="ExR-bS-e21"/>
+                        <outletCollection property="boardTiles" destination="ujd-OU-NMq" collectionClass="NSMutableArray" id="7Xc-Jg-Zor"/>
+                        <outletCollection property="boardTiles" destination="1VL-8X-wNI" collectionClass="NSMutableArray" id="Oq5-yK-LUW"/>
+                        <outletCollection property="boardTiles" destination="5Ss-bN-MpB" collectionClass="NSMutableArray" id="1Vf-24-4P3"/>
+                        <outletCollection property="boardTiles" destination="6lo-FF-CEJ" collectionClass="NSMutableArray" id="3CJ-21-CYU"/>
+                        <outletCollection property="boardTiles" destination="yP8-mc-bre" collectionClass="NSMutableArray" id="5q7-64-c6K"/>
+                        <outletCollection property="boardTiles" destination="J6R-Gk-qRH" collectionClass="NSMutableArray" id="64m-07-pUv"/>
+                        <outletCollection property="boardTiles" destination="JVU-Xk-V0U" collectionClass="NSMutableArray" id="6Mc-70-NJq"/>
+                        <outletCollection property="boardTiles" destination="baK-ND-4MA" collectionClass="NSMutableArray" id="7Pw-94-HRC"/>
+                        <outletCollection property="boardTiles" destination="L2y-md-LWM" collectionClass="NSMutableArray" id="8If-45-DGN"/>
+                        <outletCollection property="boardTiles" destination="Mdu-0t-TiU" collectionClass="NSMutableArray" id="99j-02-PjB"/>
+                        <outletCollection property="boardTiles" destination="T9M-5j-5aG" collectionClass="NSMutableArray" id="AXp-47-ChZ"/>
+                        <outletCollection property="boardTiles" destination="2qf-9H-Ux9" collectionClass="NSMutableArray" id="Bw1-82-vdg"/>
+                        <outletCollection property="boardTiles" destination="aGq-vA-fBT" collectionClass="NSMutableArray" id="HV1-96-N7s"/>
+                        <outletCollection property="boardTiles" destination="sFh-le-8TE" collectionClass="NSMutableArray" id="JYW-01-cyB"/>
+                        <outletCollection property="boardTiles" destination="DHu-d3-93g" collectionClass="NSMutableArray" id="L3T-56-53F"/>
+                        <outletCollection property="boardTiles" destination="8s4-WI-27t" collectionClass="NSMutableArray" id="M3i-52-kLx"/>
+                        <outletCollection property="boardTiles" destination="GRs-Zp-EEu" collectionClass="NSMutableArray" id="MoQ-31-Lvs"/>
+                        <outletCollection property="boardTiles" destination="Ydk-6a-nCu" collectionClass="NSMutableArray" id="Np9-01-Bkv"/>
+                        <outletCollection property="boardTiles" destination="Elf-qn-hEM" collectionClass="NSMutableArray" id="PBO-11-lGu"/>
+                        <outletCollection property="boardTiles" destination="179-e5-8i3" collectionClass="NSMutableArray" id="PkJ-94-rMP"/>
+                        <outletCollection property="boardTiles" destination="RGC-VU-33O" collectionClass="NSMutableArray" id="Q1W-77-nzl"/>
+                        <outletCollection property="boardTiles" destination="tic-Ty-gzv" collectionClass="NSMutableArray" id="Q54-51-lzk"/>
+                        <outletCollection property="boardTiles" destination="EaS-0e-DdS" collectionClass="NSMutableArray" id="SzO-06-qFQ"/>
+                        <outletCollection property="boardTiles" destination="xiy-bs-q8y" collectionClass="NSMutableArray" id="T2b-75-Gja"/>
+                        <outletCollection property="boardTiles" destination="p6e-C7-zZU" collectionClass="NSMutableArray" id="VEU-65-heu"/>
+                        <outletCollection property="boardTiles" destination="jTH-mz-yTu" collectionClass="NSMutableArray" id="Wuf-22-hCM"/>
+                        <outletCollection property="boardTiles" destination="Tuk-jf-Tmy" collectionClass="NSMutableArray" id="ZN8-01-ix7"/>
+                        <outletCollection property="boardTiles" destination="ROX-UV-ehA" collectionClass="NSMutableArray" id="ZyM-17-Ggm"/>
+                        <outletCollection property="boardTiles" destination="Rl1-1y-jx3" collectionClass="NSMutableArray" id="f5d-05-Rbc"/>
+                        <outletCollection property="boardTiles" destination="CNT-oO-Tsr" collectionClass="NSMutableArray" id="fjx-63-vS5"/>
+                        <outletCollection property="boardTiles" destination="6P7-ul-vLW" collectionClass="NSMutableArray" id="frl-87-oIf"/>
+                        <outletCollection property="boardTiles" destination="C3g-kL-wKY" collectionClass="NSMutableArray" id="g5c-83-qO1"/>
+                        <outletCollection property="boardTiles" destination="HyL-lh-Kl6" collectionClass="NSMutableArray" id="gKq-79-alJ"/>
+                        <outletCollection property="boardTiles" destination="SZk-TF-m5P" collectionClass="NSMutableArray" id="hNQ-92-QC5"/>
+                        <outletCollection property="boardTiles" destination="BwM-Aa-Cdi" collectionClass="NSMutableArray" id="lzD-41-YEf"/>
+                        <outletCollection property="boardTiles" destination="lO9-jT-e4h" collectionClass="NSMutableArray" id="ntT-48-0zA"/>
+                        <outletCollection property="boardTiles" destination="KYd-Le-WCm" collectionClass="NSMutableArray" id="p0q-24-jWL"/>
+                        <outletCollection property="boardTiles" destination="6Kb-2h-RBf" collectionClass="NSMutableArray" id="pRH-49-aB5"/>
+                        <outletCollection property="boardTiles" destination="b40-9E-7wl" collectionClass="NSMutableArray" id="put-63-ToZ"/>
+                        <outletCollection property="boardTiles" destination="Uhe-D3-I2Q" collectionClass="NSMutableArray" id="s33-65-SUV"/>
+                        <outletCollection property="boardTiles" destination="4H9-R1-sAb" collectionClass="NSMutableArray" id="sN4-50-b38"/>
+                        <outletCollection property="boardTiles" destination="YIY-BZ-iAr" collectionClass="NSMutableArray" id="uzw-65-yfI"/>
+                        <outletCollection property="boardTiles" destination="Brb-ff-egl" collectionClass="NSMutableArray" id="wvb-51-afh"/>
+                        <outletCollection property="boardTiles" destination="r5t-01-a01" collectionClass="NSMutableArray" id="c5t-01-b01"/>
+                        <outletCollection property="boardTiles" destination="r5t-02-a02" collectionClass="NSMutableArray" id="c5t-02-b02"/>
+                        <outletCollection property="boardTiles" destination="r5t-03-a03" collectionClass="NSMutableArray" id="c5t-03-b03"/>
+                        <outletCollection property="boardTiles" destination="r5t-04-a04" collectionClass="NSMutableArray" id="c5t-04-b04"/>
+                        <outletCollection property="boardTiles" destination="r5t-05-a05" collectionClass="NSMutableArray" id="c5t-05-b05"/>
+                        <outletCollection property="boardTiles" destination="r5t-06-a06" collectionClass="NSMutableArray" id="c5t-06-b06"/>
+                        <outletCollection property="boardTiles" destination="r5t-07-a07" collectionClass="NSMutableArray" id="c5t-07-b07"/>
+                        <outletCollection property="boardTiles" destination="r5t-08-a08" collectionClass="NSMutableArray" id="c5t-08-b08"/>
+                        <outletCollection property="boardTiles" destination="r5t-09-a09" collectionClass="NSMutableArray" id="c5t-09-b09"/>
+                        <outletCollection property="boardTiles" destination="r5t-10-a10" collectionClass="NSMutableArray" id="c5t-10-b10"/>
+                        <outletCollection property="boardTiles" destination="r5t-11-a11" collectionClass="NSMutableArray" id="c5t-11-b11"/>
+                        <outletCollection property="boardTiles" destination="r5t-12-a12" collectionClass="NSMutableArray" id="c5t-12-b12"/>
+                        <outletCollection property="heartImages" destination="gdu-ee-UiV" collectionClass="NSMutableArray" id="v63-EP-4JO"/>
+                        <outletCollection property="heartImages" destination="7o0-zM-DWh" collectionClass="NSMutableArray" id="k9P-2m-LxQ"/>
+                        <outletCollection property="heartImages" destination="1fi-Ub-pLl" collectionClass="NSMutableArray" id="r4T-8n-WpZ"/>
+                        <outletCollection property="heartImages" destination="Pcu-Hg-Hku" collectionClass="NSMutableArray" id="b7V-1c-JhM"/>
+                        <outletCollection property="heartImages" destination="O9A-WM-ezW" collectionClass="NSMutableArray" id="y2X-6q-Nds"/>
+                        <outletCollection property="heartImages" destination="R58-JF-kqP" collectionClass="NSMutableArray" id="m5F-9z-RtK"/>
+                        <outletCollection property="heartImages" destination="u7l-Pa-9Ir" collectionClass="NSMutableArray" id="p8L-3w-CvB"/>
+                        <outletCollection property="heartImages" destination="8Gn-ba-Xif" collectionClass="NSMutableArray" id="d1G-7y-Hjn"/>
+                        <outletCollection property="heartImages" destination="4a7-uY-yZY" collectionClass="NSMutableArray" id="w6S-4k-Fqm"/>
+                        <outletCollection property="heartImages" destination="6JC-O6-wYV" collectionClass="NSMutableArray" id="z3N-5r-Txc"/>
+                        <outletCollection property="letterButtons" destination="Goj-Hj-x7S" collectionClass="NSMutableArray" id="zw9-oZ-50H"/>
+                        <outletCollection property="letterButtons" destination="JuR-l0-iSz" collectionClass="NSMutableArray" id="A8Y-KO-ENK"/>
+                        <outletCollection property="letterButtons" destination="Guh-tG-B5A" collectionClass="NSMutableArray" id="THl-tF-IVS"/>
+                        <outletCollection property="letterButtons" destination="FEg-3g-Zae" collectionClass="NSMutableArray" id="dAy-4L-0fP"/>
+                        <outletCollection property="letterButtons" destination="2kJ-q2-6oO" collectionClass="NSMutableArray" id="VGn-YN-V5v"/>
+                        <outletCollection property="letterButtons" destination="fHv-tg-Fdu" collectionClass="NSMutableArray" id="0r2-PU-dEa"/>
+                        <outletCollection property="letterButtons" destination="TWo-F4-uBW" collectionClass="NSMutableArray" id="M3z-2y-xXA"/>
+                        <outletCollection property="letterButtons" destination="zL8-XL-3kX" collectionClass="NSMutableArray" id="1pD-cJ-SfG"/>
+                        <outletCollection property="letterButtons" destination="54d-MO-9bZ" collectionClass="NSMutableArray" id="4yx-WR-7JJ"/>
+                        <outletCollection property="letterButtons" destination="g7M-fU-DqL" collectionClass="NSMutableArray" id="ic2-yB-VLp"/>
+                        <outletCollection property="letterButtons" destination="N9C-Ot-bWx" collectionClass="NSMutableArray" id="3Ab-fJ-zLQ"/>
+                        <outletCollection property="letterButtons" destination="FgE-Z1-qUm" collectionClass="NSMutableArray" id="I9g-hX-Pq2"/>
+                        <outletCollection property="letterButtons" destination="h27-4f-Sdm" collectionClass="NSMutableArray" id="4tH-cI-SnS"/>
+                        <outletCollection property="letterButtons" destination="M2E-wX-aNw" collectionClass="NSMutableArray" id="E4W-sG-wbl"/>
+                        <outletCollection property="letterButtons" destination="0jQ-is-EHq" collectionClass="NSMutableArray" id="wB1-H8-nWx"/>
+                        <outletCollection property="letterButtons" destination="IDV-W6-dMM" collectionClass="NSMutableArray" id="yfA-jf-84U"/>
+                        <outletCollection property="letterButtons" destination="OTF-3p-L0M" collectionClass="NSMutableArray" id="FT2-1c-G4O"/>
+                        <outletCollection property="letterButtons" destination="K3K-62-0mi" collectionClass="NSMutableArray" id="7C2-Pi-CIh"/>
+                        <outletCollection property="letterButtons" destination="SU2-l6-DDR" collectionClass="NSMutableArray" id="Udd-Gk-atY"/>
+                        <outletCollection property="letterButtons" destination="f5f-Wo-XP6" collectionClass="NSMutableArray" id="s7d-3v-QfA"/>
+                        <outletCollection property="letterButtons" destination="GPe-8D-32s" collectionClass="NSMutableArray" id="DU0-KL-Stv"/>
+                        <outletCollection property="letterButtons" destination="fcP-bI-6BM" collectionClass="NSMutableArray" id="d5n-U9-DIW"/>
+                        <outletCollection property="letterButtons" destination="zaA-hS-sEP" collectionClass="NSMutableArray" id="wlD-YV-n59"/>
+                        <outletCollection property="letterButtons" destination="uSN-Xm-ooh" collectionClass="NSMutableArray" id="T5x-4u-yMp"/>
+                        <outletCollection property="letterButtons" destination="LkF-Sm-gh3" collectionClass="NSMutableArray" id="QRz-n6-YvH"/>
+                        <outletCollection property="letterButtons" destination="46T-mE-iuZ" collectionClass="NSMutableArray" id="ajv-fK-LA1"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
+                <exit id="pS1-Qg-pDF" userLabel="Exit" sceneMemberID="exit"/>
+            </objects>
+            <point key="canvasLocation" x="138.1679389312977" y="127.46478873239437"/>
+        </scene>
+        <!--Home Screen-->
+        <scene sceneID="czM-xX-bPd">
+            <objects>
+                <viewController id="CHr-Jh-QVy" customClass="HomeScreen" customModule="WheelofFortune" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="yzy-Ky-m4c">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="P5D-7a-yVq">
+                                <rect key="frame" x="126.66666666666669" y="734" width="140" height="48"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="140" id="zqQ-YG-IUG"/>
+                                    <constraint firstAttribute="height" constant="48" id="LCh-js-abr"/>
+                                </constraints>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="filled" title="Play">
+                                    <fontDescription key="titleFontDescription" type="boldSystem" pointSize="20"/>
+                                </buttonConfiguration>
+                                <connections>
+                                    <segue destination="BYZ-38-t0r" kind="presentation" modalPresentationStyle="fullScreen" id="7Oy-bI-Dcg"/>
+                                </connections>
+                            </button>
+                            <tableView clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" dataMode="prototypes" style="plain" separatorStyle="default" rowHeight="-1" estimatedRowHeight="-1" sectionHeaderHeight="-1" estimatedSectionHeaderHeight="-1" sectionFooterHeight="-1" estimatedSectionFooterHeight="-1" translatesAutoresizingMaskIntoConstraints="NO" id="j0i-EB-X9G">
+                                <rect key="frame" x="24" y="248" width="345" height="462"/>
+                                <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                <prototypes>
+                                    <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" selectionStyle="blue" hidesAccessoryWhenEditing="NO" indentationLevel="1" indentationWidth="0.0" reuseIdentifier="myCell" id="eIl-Gr-Iqf">
+                                        <rect key="frame" x="0.0" y="50" width="345" height="51"/>
+                                        <autoresizingMask key="autoresizingMask"/>
+                                        <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" insetsLayoutMarginsFromSafeArea="NO" tableViewCell="eIl-Gr-Iqf" id="Wsc-l1-h1k">
+                                            <rect key="frame" x="0.0" y="0.0" width="345" height="51"/>
+                                            <autoresizingMask key="autoresizingMask"/>
+                                        </tableViewCellContentView>
+                                    </tableViewCell>
+                                </prototypes>
+                                <connections>
+                                    <outlet property="dataSource" destination="CHr-Jh-QVy" id="hTu-Oi-qs9"/>
+                                    <outlet property="delegate" destination="CHr-Jh-QVy" id="5VV-hk-ofw"/>
+                                </connections>
+                            </tableView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" verticalCompressionResistancePriority="1000" text="High Scores:" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="SDm-Bs-mQc">
+                                <rect key="frame" x="147.66666666666666" y="215" width="98" height="21"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="Wheel_of_Fortune_logo" translatesAutoresizingMaskIntoConstraints="NO" id="O8F-gF-pDy">
+                                <rect key="frame" x="24" y="79" width="345" height="120"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="120" id="n6P-2h-yB5">
+                                        <variation key="heightClass=compact" constant="72"/>
+                                    </constraint>
+                                </constraints>
+                            </imageView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="feX-pM-T0i"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="P5D-7a-yVq" firstAttribute="centerX" secondItem="yzy-Ky-m4c" secondAttribute="centerX" id="TDk-ZL-O3G"/>
+                            <constraint firstItem="feX-pM-T0i" firstAttribute="bottom" secondItem="P5D-7a-yVq" secondAttribute="bottom" constant="36" id="blT-DN-jKo">
+                                <variation key="heightClass=compact" constant="16"/>
+                            </constraint>
+                            <constraint firstItem="O8F-gF-pDy" firstAttribute="top" secondItem="feX-pM-T0i" secondAttribute="top" constant="20" id="r4Q-7k-zD8">
+                                <variation key="heightClass=compact" constant="10"/>
+                            </constraint>
+                            <constraint firstItem="O8F-gF-pDy" firstAttribute="leading" secondItem="feX-pM-T0i" secondAttribute="leading" constant="24" id="t8S-5m-aF2"/>
+                            <constraint firstItem="feX-pM-T0i" firstAttribute="trailing" secondItem="O8F-gF-pDy" secondAttribute="trailing" constant="24" id="v2U-9n-cG6"/>
+                            <constraint firstItem="SDm-Bs-mQc" firstAttribute="top" secondItem="O8F-gF-pDy" secondAttribute="bottom" constant="16" id="x6W-3p-eH9">
+                                <variation key="heightClass=compact" constant="8"/>
+                            </constraint>
+                            <constraint firstItem="SDm-Bs-mQc" firstAttribute="centerX" secondItem="yzy-Ky-m4c" secondAttribute="centerX" id="z9Y-4q-gJ3"/>
+                            <constraint firstItem="j0i-EB-X9G" firstAttribute="top" secondItem="SDm-Bs-mQc" secondAttribute="bottom" constant="12" id="c3A-8r-jK7">
+                                <variation key="heightClass=compact" constant="6"/>
+                            </constraint>
+                            <constraint firstItem="j0i-EB-X9G" firstAttribute="leading" secondItem="feX-pM-T0i" secondAttribute="leading" constant="24" id="e7C-2s-mL4"/>
+                            <constraint firstItem="feX-pM-T0i" firstAttribute="trailing" secondItem="j0i-EB-X9G" secondAttribute="trailing" constant="24" id="g1E-6t-pM8"/>
+                            <constraint firstItem="P5D-7a-yVq" firstAttribute="top" secondItem="j0i-EB-X9G" secondAttribute="bottom" constant="24" id="j5G-9u-rN2">
+                                <variation key="heightClass=compact" constant="12"/>
+                            </constraint>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" id="gxa-lD-sOY"/>
+                    <connections>
+                        <outlet property="leaderboardTable" destination="j0i-EB-X9G" id="b9r-7C-6Kg"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="K8f-sC-eSk" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1081.679389312977" y="152.81690140845072"/>
+        </scene>
+    </scenes>
+    <resources>
+        <image name="Wheel_of_Fortune_logo" width="457" height="173"/>
+        <image name="blue block" width="55" height="73"/>
+        <image name="heart" width="1920" height="1920"/>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>
+
